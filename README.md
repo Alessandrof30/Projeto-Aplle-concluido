@@ -7,17 +7,17 @@
 Um site moderno e interativo desenvolvido para apresentar produtos tecnológicos de forma elegante.  
 O projeto utiliza **HTML**, **CSS** e **JavaScript** para criar uma vitrine animada com transições suaves e design futurista.
 
-## 🚀 Tecnologia usadas
+##  Tecnologia usadas
 - **HTML5** → estrutura da página  
 - **CSS3** → estilização e animações  
 - **JavaScript** → controle do carrossel e interatividade  
 
-## 💡 Funcionalidades
+##  Funcionalidades
 - Navegação entre produtos com botões ou automática  
 - Animações suaves nas transições  
 - Layout responsivo e moderno  
 
-## 🧠 Aprendizados
+##  Aprendizados
 Esse projeto reforça conceitos como:
 - Manipulação do DOM em JavaScript  
 - Transições e animações com CSS  
